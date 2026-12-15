@@ -8,3 +8,8 @@ Welcome to **Or Atias**'s repository of professional certifications and course c
 * **Issuing Organization:** AWS Training & Certification
 * **Completion Date:** December 13, 2026
 * **Certificate File:** [View Certificate](./AWS-Cloud-Practitioner-Certificate.pdf)
+
+### 2. Claude Code in action
+* **Issuing Organization:** Claude Academy
+* **Completion Date:** December 15, 2026
+* **Certificate File:** [View Certificate](./Claude-Code-in-Action-Certificate.png)

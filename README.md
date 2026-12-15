@@ -12,4 +12,4 @@ Welcome to **Or Atias**'s repository of professional certifications and course c
 ### 2. Claude Code in action
 * **Issuing Organization:** Claude Academy
 * **Completion Date:** December 15, 2026
-* **Certificate File:** [View Certificate](./Claude-Code-in-Action-Certificate.png)
+* **Certificate File:** [View Certificate](./claude-academy-badge-claude-code-in-action.pdf)

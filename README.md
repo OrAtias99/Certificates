@@ -13,3 +13,10 @@ Welcome to **Or Atias**'s repository of professional certifications and course c
 * **Issuing Organization:** Claude Academy
 * **Completion Date:** December 15, 2026
 * **Certificate File:** [View Certificate](./claude-academy-badge-claude-code-in-action.pdf)
+
+### 3. Claude 101
+* **Issuing Organization:** Claude Academy
+* **Completion Date:** December 17, 2026
+* **Certificate File:** [View Certificate](./claude-academy-badge-claude-101.pdf)
+* **Verification:** [Verify Badge](https://academy.claude.com/verify/8fff40e02be1fa14c88caa5e72d7aa96)
+```[cite: 2, 3, 5, 6]
